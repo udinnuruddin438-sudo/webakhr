@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure | Pendakian Alam</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- File CSS Lokal -->
+    <link rel="stylesheet" href="destinasi.css">
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-mountain me-2"></i>ADVENTURE</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="destinasi.html">Destinasi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeri.html">Galeri</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tentang.html">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="kontak.html">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+     <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Puncak Puthuk Siwur</h1>
+            <p>Gunung yang pernah saya daki</p>
+        </div>
+    </header>
+
+<!-- Detail Konten -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Gambar Utama -->
+                <div class="col-lg-7 mb-4 mb-lg-0">
+                    <img src="informasi2.jpeg" alt="Puthuk Siwur" class="img-fluid rounded shadow w-100">
+                </div>
+
+                <!-- Informasi Destinasi -->
+                <div class="col-lg-5">
+                    <div class="card border-0 shadow p-4">
+                        <h3 class="mb-3">Informasi Tempat</h3>
+                        <p class="text-muted">
+                            Puthuk Siwur adalah sebuah bukit yang terletak di kawasan Taman Hutan Raya Raden Soerjo dan menjadi destinasi pendakian populer di Kabupaten Mojokerto, Jawa Timur. Berlokasi di Desa Claket, Kecamatan Pacet, bukit dengan ketinggian 1.429 mdpl ini menawarkan panorama Gunung Penanggungan serta jalur pendakian yang dikelilingi hutan pinus dan hamparan ilalang.[2] Puthuk Siwur sering disebut sebagai destinasi yang cocok untuk pendaki pemula atau aktivitas berkemah akhir pekan ("tektok").
+                        </p>
+                        <p class="text-muted">
+                            Nama "Puthuk" dalam bahasa Jawa berarti "bukit", sedangkan "Siwur" berarti "gayung". Dinamakan demikian karena bentuk bukit ini dianggap menyerupai gayung.[3] Nama ini juga dikaitkan dengan sebuah goa yang terdapat di kawasan ini, meskipun tidak berada langsung di puncaknya.
+                        </p>
+                        <a href="destinasi.html" class="btn btn-warning w-100 mt-3">Kembali</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Deskripsi Lengkap -->
+            <div class="row mt-5">
+                <div class="col-lg-12">
+                    <h3 class="mb-4">Tentang Puncak Puthuk Siwur</h3>
+                    <p>
+                        Puthuk Siwur merupakan bagian dari rangkaian Pegunungan Anjasmoro di dalam kawasan konservasi Taman Hutan Raya Raden Soerjo. Akses menuju base camp pendakian di Dusun Mligi, Desa Claket dapat ditempuh dengan kendaraan dari Kota Mojokerto atau Surabaya.[2] Titik awal pendakian terletak di Jalan Mustofa Kamal Pasa.
+                    </p>
+                    <p>
+                        alur pendakian Puthuk Siwur terbilang singkat, dengan waktu tempuh rata-rata 2 hingga 3 jam untuk mencapai puncak, sehingga cocok untuk pendaki pemula.[1] Medan pendakian bervariasi, meliputi jalur yang diapit hutan pinus, menyusuri punggungan bukit, dan area terbuka dengan hamparan ilalang.
+                    </p>                       
+                     </div>
+                </div>
+            </div>
+ <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>@odin Adventure Pendakian Alam.</p>
+        </div>
+    </footer>
+
+
+ <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- File JS Lokal -->
+  <script>
+window.addEventListener("scroll", function() {
+    let navbar = document.querySelector(".navbar");
+
+    if (window.scrollY > 50) {
+        navbar.classList.add("scrolled");
+    } else {
+        navbar.classList.remove("scrolled");
+    }
+});
+</script>
+</body>
+</html>

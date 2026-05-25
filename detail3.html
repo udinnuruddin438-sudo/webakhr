@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure | Pendakian Alam</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- File CSS Lokal -->
+    <link rel="stylesheet" href="destinasi.css">
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-mountain me-2"></i>ADVENTURE</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="destinasi.html">Destinasi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeri.html">Galeri</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tentang.html">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="kontak.html">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+     <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Puncak Gunung Penanggungan</h1>
+            <p>Gunung yang pernah saya daki</p>
+        </div>
+    </header>
+
+<!-- Detail Konten -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Gambar Utama -->
+                <div class="col-lg-7 mb-4 mb-lg-0">
+                    <img src="informasi3.jpeg" alt="Puthuk Siwur" class="img-fluid rounded shadow w-100">
+                </div>
+
+                <!-- Informasi Destinasi -->
+                <div class="col-lg-5">
+                    <div class="card border-0 shadow p-4">
+                        <h3 class="mb-3">Informasi Tempat</h3>
+                        <p class="text-muted">
+                            Gunung Penanggungan atau yang dikenal juga dengan nama Gunung Pawitra memiliki ketinggian 1.653 mdpl. Penanggungan merupakan gunung berapi kerucut dalam kondisi istirahat yang berada di Jawa Timur, Indonesia. Posisinya berada di perbatasan dua kabupaten, yaitu Kabupaten Mojokerto (sisi barat) dan Kabupaten Pasuruan (sisi timur) dan berjarak kurang lebih 55 km sebelah selatan kota Surabaya. Dalam Bahasa Jawa Sansekerta arti Pawitra adalah tempat yang Berkabut .
+                        </p>
+                        <p class="text-muted">
+                            Gunung Penanggungan merupakan gunung kecil yang berada pada satu kluster dengan Gunung Arjuno dan Gunung Welirang yang jauh lebih besar. Meskipun kecil, gunung ini memiliki keunikan dari sisi kisah sejarah, karena di sekujur permukaannya, mulai dari kaki sampai mendekati puncak, dipenuhi banyak situs kepurbakalaan yang dibangun pada periode Hindu-Buddha dalam sejarah Indonesia.
+                        </p>
+                        <a href="destinasi.html" class="btn btn-warning w-100 mt-3">Kembali</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Deskripsi Lengkap -->
+            <div class="row mt-5">
+                <div class="col-lg-12">
+                    <h3 class="mb-4">Tentang Puncak Gunung Penanggungan</h3>
+                    <p>
+                       Gunung Penanggungan dipandang sebagai gunung keramat, suci, dan merupakan jelmaan Mahameru, gunungnya para dewa. Hal tersebut juga terkait dengan tata letak Gunung Penanggungan yang unik. Dalam kitab Tantu Panggelaran Saka 1557 atau 1635 M, konon dinyatakan bahwa para dewa sepakat untuk menyetujui bahwa manusia dapat berkembang di Pulau Jawa, tetapi pulau itu tidak stabil, selalu berguncang diterpa ombak lautan. Lalu untuk menstabilkan kondisi Pulau Jawa, para dewa memindahkan Gunung Mahameru dari Jambhudwipa ke Jawadwipa. 
+                    </p>
+                    <p>
+                        Dalam perjalanan kepindahan tersebut, sebagian Mahameru ada yang rontok berjatuhan, maka menjelmalah gunung-gemunung yang ada di Pulau Jawa dari barat ke timur. Bagian terbesarnya jatuh menjelma menjadi Gunung Semeru, sedang puncak Mahameru dihempaskan oleh para dewa menjadi Pawitra yang sekarang disebut Gunung Penanggungan. Oleh karena itu, Pawitra menjadi gunung yang keramat dalam pemikiran Jawa masa Hindu-Buddha, karena puncak Mahameru yang dipindahkan ke Jawa.
+                    </p>                       
+                     </div>
+                </div>
+            </div>
+ <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>@odin Adventure Pendakian Alam.</p>
+        </div>
+    </footer>
+
+
+ <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- File JS Lokal -->
+  <script>
+window.addEventListener("scroll", function() {
+    let navbar = document.querySelector(".navbar");
+
+    if (window.scrollY > 50) {
+        navbar.classList.add("scrolled");
+    } else {
+        navbar.classList.remove("scrolled");
+    }
+});
+</script>
+</body>
+</html>
